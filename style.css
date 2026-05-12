@@ -1,0 +1,98 @@
+body{
+    color: white;
+    background: radial-gradient(circle, rgba(128, 14, 58, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    margin: 0px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+    color: pink;
+}
+
+.header{
+    text-align: center;
+}
+#name {
+    font-weight: bolder;
+}
+
+.header img{
+    border-radius: 100%;
+    width:150px;
+    border: 2px solid #800e3a66 ;
+}
+
+img:hover {
+    width: 180px;
+    transition: 0.3s ease-in-out 0.2s;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: pink;
+    font-size: medium;
+    transition: 0.3s ease-in-out 0.2s;
+}
+
+.contact_info{
+    font-size: small;
+    text-align: center;
+}
+.contact_info ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0px;
+    justify-content: center;
+}
+
+.summary {
+    text-align: justify;
+}
+
+#edu_more_info {
+    font-weight: lighter;
+}
+
+.tech_skills table, th, td{
+    border: 1px solid;
+    border-collapse: collapse;
+}
+
+.download_cv{
+    text-align: center;
+}
+
+button {
+    background: rgba(128, 14, 58, 1);
+    color: white;
+    size: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button:hover {
+    color: black;
+    background-color: rgb(179, 121, 131);
+    transition: 0.2s ease-in-out 0.2s;
+}
+
+footer{
+    text-align: center;
+}
+
+footer a {
+    color: pink;
+}
